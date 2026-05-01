@@ -1,0 +1,16 @@
+{
+  "name": "CareBridge AI",
+  "description": "Global healthcare accessibility startup bridging the health gap for underserved communities. AI-powered triage and multilingual guidance built for humanitarian impact.",
+  "requestFramePermissions": [
+    "geolocation",
+    "notifications",
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "Gemini 2.0 AI Assistant",
+    "Real-time Triage",
+    "Multilingual support (RTL)",
+    "Image-based symptom analysis"
+  ]
+}
