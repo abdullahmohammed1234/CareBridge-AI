@@ -195,7 +195,7 @@ CareBridge AI addresses critical gaps in healthcare accessibility, particularly 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourorg/carebridge-ai.git
+   git clone https://github.com/abdullahmohammed1234/carebridge-ai.git
    cd carebridge-ai
    ```
 
@@ -331,34 +331,6 @@ carebridge-ai/
 - Performance optimizations
 - UI/UX enhancements
 - Data visualizations
-
----
-
-## 🤝 Contributing
-
-We welcome contributions from developers, designers, and healthcare professionals!
-
-### How to Contribute
-
-1. **Fork the repository**
-2. **Create a feature branch**: `git checkout -b feature/amazing-feature`
-3. **Commit changes**: `git commit -m 'Add amazing feature'`
-4. **Push to branch**: `git push origin feature/amazing-feature`
-5. **Open a Pull Request**
-
-### Development Commands
-
-```bash
-# Development
-npm run dev          # Start dev server
-
-# Building
-npm run build        # Production build
-npm run clean        # Remove build artifacts
-
-# Code Quality
-npm run lint         # TypeScript type checking
-```
 
 ---
 
